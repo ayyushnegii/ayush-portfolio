@@ -1,0 +1,5 @@
+/* Custom overrides */
+html { scroll-behavior: smooth; }
+[data-theme="dark"] body { background-color: #111; color: #ddd; }
+nav a:hover { border-bottom: 2px solid currentColor; }
+#theme-toggle, #theme-toggle-mobile { transition: transform 0.3s; }
