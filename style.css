@@ -1,5 +1,145 @@
-/* Custom overrides */
-html { scroll-behavior: smooth; }
-[data-theme="dark"] body { background-color: #111; color: #ddd; }
-nav a:hover { border-bottom: 2px solid currentColor; }
-#theme-toggle, #theme-toggle-mobile { transition: transform 0.3s; }
+/* Custom Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.fade-in {
+    opacity: 0;
+    animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.fade-in:nth-child(1) { animation-delay: 0.1s; }
+.fade-in:nth-child(2) { animation-delay: 0.2s; }
+.fade-in:nth-child(3) { animation-delay: 0.3s; }
+.fade-in:nth-child(4) { animation-delay: 0.4s; }
+.fade-in:nth-child(5) { animation-delay: 0.5s; }
+.fade-in:nth-child(6) { animation-delay: 0.6s; }
+.fade-in:nth-child(7) { animation-delay: 0.7s; }
+.fade-in:nth-child(8) { animation-delay: 0.8s; }
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+.dark ::-webkit-scrollbar-track {
+    background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+    background: #475569;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+}
+
+/* Focus styles for accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #0ea5e9;
+    outline-offset: 2px;
+}
+
+/* Form input transitions */
+input,
+textarea {
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* Project card hover effects */
+#projects .bg-white.dark\:bg-slate-800,
+#projects .bg-slate-50.dark\:bg-slate-700 {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Skill badge animations */
+#skills > div > div {
+    cursor: default;
+}
+
+/* Nav link active state */
+nav a.active {
+    color: #0ea5e9;
+}
+
+/* Prevent layout shift during dark mode transition */
+body {
+    will-change: background-color, color;
+}
+
+/* Enhanced form styles */
+input:focus,
+textarea:focus {
+    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.15);
+}
+
+.dark input:focus,
+.dark textarea:focus {
+    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.25);
+}
+
+/* Mobile navigation */
+@media (max-width: 639px) {
+    nav {
+        padding: 0 1rem;
+    }
+    
+    nav a:not(.text-xl) {
+        display: none;
+    }
+}
+
+/* Print styles */
+@media print {
+    nav,
+    #theme-toggle {
+        display: none;
+    }
+    
+    body {
+        background: white;
+        color: black;
+    }
+}

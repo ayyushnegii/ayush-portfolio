@@ -1,121 +1,251 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ayush Negi Portfolio</title>
-  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.3/dist/tailwind.min.css" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Doe | Full Stack Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#8b5cf6',
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body class="font-sans bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
-  <!-- Navbar -->
-  <nav class="fixed w-full bg-white dark:bg-gray-800/80 backdrop-blur z-10 border-b border-gray-200 dark:border-gray-700">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
-      <a href="/" class="text-2xl font-bold text-gray-800 dark:text-white">✧ Ayush Negi</a>
-      <div class="hidden md:flex space-x-6 items-center">
-        <a href="#hero" class="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white">Home</a>
-        <a href="#about" class="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white">About</a>
-        <a href="#projects" class="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white">Projects</a>
-        <a href="#contact" class="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white">Contact</a>
-        <button id="theme-toggle" class="p-1 rounded-full bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition">🌙</button>
-      </div>
-      <button id="mobile-menu-toggle" class="md:hidden p-2 rounded">
-        <svg class="w-6 h-6 text-gray-800 dark:text-gray-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-      </button>
-    </div>
-  </nav>
-  <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
-    <a href="#hero" class="block px-4 py-2 text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white">Home</a>
-    <a href="#about" class="block px-4 py-2 text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white">About</a>
-    <a href="#projects" class="block px-4 py-2 text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white">Projects</a>
-    <a href="#contact" class="block px-4 py-2 text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white">Contact</a>
-    <button id="theme-toggle-mobile" class="w-full text-left p-4 flex items-center space-x-2 text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white focus:outline-none">🌙 Theme</button>
-  </div>
-
-  <!-- Hero -->
-  <section id="hero" class="min-h-screen flex flex-col justify-center items-center bg-gradient-to-r from-blue-400 to-purple-500 text-white">
-    <img src="https://via.placeholder.com/150" alt="Profile photo" class="w-32 h-32 rounded-full border-4 border-white mb-6 shadow-lg" />
-    <h1 class="text-4xl md:text-6xl font-bold mb-3">Hi, I’m Ayush Negi</h1>
-    <p class="text-lg md:text-2xl mb-8 text-center max-w-xl">Full‑stack developer creating clean, scalable solutions.</p>
-    <a href="#projects" class="px-8 py-3 bg-white text-gray-800 rounded-full font-semibold hover:bg-gray-200 transition">Explore Work</a>
-  </section>
-
-  <!-- About -->
-  <section id="about" class="py-20 bg-white dark:bg-gray-800">
-    <div class="max-w-3xl mx-auto text-center px-4">
-      <h2 class="text-3xl font-bold mb-6">About Me</h2>
-      <p class="text-lg text-gray-600 dark:text-gray-300 mb-8">I specialize in JavaScript, Python, and cloud architecture, delivering performant web apps and APIs.</p>
-      <div class="flex flex-wrap justify-center gap-4">
-        <div class="flex items-center space-x-2 bg-gray-200 dark:bg-gray-700 px-3 py-1 rounded"><svg class="w-5 h-5 text-yellow-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 20a10 10 0 100-20 10 10 0 000 20z"/></svg><span class="text-sm font-medium text-gray-800 dark:text-gray-200">JavaScript</span></div>
-        <div class="flex items-center space-x-2 bg-gray-200 dark:bg-gray-700 px-3 py-1 rounded"><svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M4 6h12v1H4V6zm0 5h12v1H4v-1zm0 5h12v1H4v-1z"/></svg><span class="text-sm font-medium text-gray-800 dark:text-gray-200">Node.js</span></div>
-        <div class="flex items-center space-x-2 bg-gray-200 dark:bg-gray-700 px-3 py-1 rounded"><svg class="w-5 h-5 text-red-500" fill="currentColor" viewBox="0 0 20 20"><path d="M17 9V4a1 1 0 00-1-1H4v14h12V9zM5 5h9v3H5V5z"/></svg><span class="text-sm font-medium text-gray-800 dark:text-gray-200">AWS</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects" class="py-20">
-    <div class="max-w-6xl mx-auto px-4">
-      <h2 class="text-3xl font-bold mb-12 text-center">Projects</h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
-          <img src="https://via.placeholder.com/400x200" alt="Project snapshot" class="w-full h-48 object-cover" />
-          <div class="p-6">
-            <h3 class="text-xl font-semibold mb-2">Project Title 1</h3>
-            <p class="text-gray-600 dark:text-gray-300 mb-4">Brief description, tech stack, impact.</p>
-            <a href="#" class="text-indigo-600 hover:underline">View Demo</a>
-            <span class="ml-4 text-sm text-gray-500">#React #Node #AWS</span>
-          </div>
+<body class="bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-300">
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="text-xl font-bold text-primary">JD</a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#hero" class="nav-link hover:text-primary transition-colors">Home</a>
+                    <a href="#about" class="nav-link hover:text-primary transition-colors">About</a>
+                    <a href="#projects" class="nav-link hover:text-primary transition-colors">Projects</a>
+                    <a href="#contact" class="nav-link hover:text-primary transition-colors">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button id="theme-toggle" class="p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block"></i>
+                    </button>
+                    <button id="mobile-menu-btn" class="md:hidden p-2">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
         </div>
-        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
-          <img src="https://via.placeholder.com/400x200" alt="Project snapshot" class="w-full h-48 object-cover" />
-          <div class="p-6">
-            <h3 class="text-xl font-semibold mb-2">Project Title 2</h3>
-            <p class="text-gray-600 dark:text-gray-300 mb-4">Another brief description with different tech.</p>
-            <a href="#" class="text-indigo-600 hover:underline">View Demo</a>
-            <span class="ml-4 text-sm text-gray-500">#Python #Flask #PostgreSQL</span>
-          </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
+            <div class="px-4 py-4 space-y-3">
+                <a href="#hero" class="block py-2 nav-link hover:text-primary">Home</a>
+                <a href="#about" class="block py-2 nav-link hover:text-primary">About</a>
+                <a href="#projects" class="block py-2 nav-link hover:text-primary">Projects</a>
+                <a href="#contact" class="block py-2 nav-link hover:text-primary">Contact</a>
+            </div>
         </div>
-        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
-          <img src="https://via.placeholder.com/400x200" alt="Project snapshot" class="w-full h-48 object-cover" />
-          <div class="p-6">
-            <h3 class="text-xl font-semibold mb-2">Project Title 3</h3>
-            <p class="text-gray-600 dark:text-gray-300 mb-4">Third project highlight – mobile or API.</p>
-            <a href="#" class="text-indigo-600 hover:underline">View Demo</a>
-            <span class="ml-4 text-sm text-gray-500">#ReactNative #GraphQL #Docker</span>
-          </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center pt-16 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1 text-center md:text-left">
+                <p class="text-primary font-semibold mb-2">Hello, I'm</p>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4">John Doe</h1>
+                <p class="text-xl sm:text-2xl text-gray-600 dark:text-gray-400 mb-6">Full Stack Developer & UI/UX Designer</p>
+                <p class="text-gray-600 dark:text-gray-400 mb-8 max-w-lg mx-auto md:mx-0">
+                    Building elegant solutions with clean code. Passionate about creating impactful digital experiences.
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a href="#contact" class="px-8 py-3 bg-primary text-white rounded-lg font-semibold hover:bg-secondary transition-colors">
+                        Get in Touch
+                    </a>
+                    <a href="#projects" class="px-8 py-3 border-2 border-primary text-primary dark:text-primary rounded-lg font-semibold hover:bg-primary hover:text-white transition-colors">
+                        View Work
+                    </a>
+                </div>
+                <div class="flex gap-4 mt-8 justify-center md:justify-start">
+                    <a href="#" class="text-2xl text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"><i class="fab fa-github"></i></a>
+                    <a href="#" class="text-2xl text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="text-2xl text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="relative">
+                    <div class="w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-gradient-to-br from-primary to-secondary p-1">
+                        <div class="w-full h-full rounded-full bg-gray-200 dark:bg-gray-700 overflow-hidden">
+                            <img src="https://via.placeholder.com/320" alt="Profile" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact -->
-  <section id="contact" class="py-20 bg-gray-100 dark:bg-gray-900">
-    <div class="max-w-2xl mx-auto px-4">
-      <h2 class="text-3xl font-bold text-center mb-12">Get in Touch</h2>
-      <form id="contact-form" class="space-y-6">
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
-          <input type="text" placeholder="Your Name" class="w-full rounded border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800/80 p-3 focus:ring-indigo-500 focus:border-indigo-500" />
-          <input type="email" placeholder="Your Email" class="w-full rounded border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800/80 p-3 focus:ring-indigo-500 focus:border-indigo-500" />
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 bg-white dark:bg-gray-800">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4">About Me</h2>
+            <p class="text-gray-600 dark:text-gray-400 text-center mb-12 max-w-2xl mx-auto">
+                Here you will find more information about me, what I do, and my current skills.
+            </p>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4">Get to know me!</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">
+                        I'm a Full Stack Developer building Web Applications and Websites. I enjoy creating things that live on the internet, whether that be websites, applications, or anything in between.
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6">
+                        My goal is to always build products that provide pixel-perfect, performant, and accessible experiences.
+                    </p>
+                    <a href="#contact" class="inline-block px-6 py-3 bg-primary text-white rounded-lg font-semibold hover:bg-secondary transition-colors">
+                        Contact Me
+                    </a>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">My Skills</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-full text-sm font-medium">HTML</span>
+                        <span class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-full text-sm font-medium">CSS</span>
+                        <span class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-full text-sm font-medium">JavaScript</span>
+                        <span class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-full text-sm font-medium">React</span>
+                        <span class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-full text-sm font-medium">Node.js</span>
+                        <span class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-full text-sm font-medium">Python</span>
+                        <span class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-full text-sm font-medium">Tailwind</span>
+                        <span class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-full text-sm font-medium">Git</span>
+                        <span class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-full text-sm font-medium">MongoDB</span>
+                        <span class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-full text-sm font-medium">SQL</span>
+                        <span class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-full text-sm font-medium">TypeScript</span>
+                        <span class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded-full text-sm font-medium">Figma</span>
+                    </div>
+                </div>
+            </div>
         </div>
-        <textarea placeholder="Your Message" class="w-full rounded border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800/80 p-3 focus:ring-indigo-500 focus:border-indigo-5 h-32"></textarea>
-        <button type="submit" class="w-full py-3 bg-indigo-600 text-white rounded hover:bg-indigo-700 transition">Send Message</button>
-      </form>
-      <p class="mt-4 text-center text-gray-600 dark:text-gray-300">or email <a href="mailto:ayush@example.com" class="text-indigo-600 hover:underline">ayush@example.com</a></p>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer -->
-  <footer class="py-6 bg-gray-800 text-gray-300">
-    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center px-4 space-y-4 md:space-y-0">
-      <p class="text-sm">© 2026 Ayush Negi | All rights reserved</p>
-      <div class="flex space-x-4">
-        <a href="https://linkedin.com/in/ayushneg" target="_blank" class="text-gray-400 hover:text-white">LinkedIn</a>
-        <a href="https://github.com/ayushneg" target="_blank" class="text-gray-400 hover:text-white">GitHub</a>
-      </div>
-    </div>
-  </footer>
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4">My Projects</h2>
+            <p class="text-gray-600 dark:text-gray-400 text-center mb-12 max-w-2xl mx-auto">
+                Here you will find some of my personal and client projects that I created with each project containing its own case study.
+            </p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+                        <i class="fas fa-shopping-cart text-6xl text-white/50"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">E-Commerce Platform</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">A full-featured online store with payment integration, inventory management, and analytics dashboard.</p>
+                        <div class="flex gap-2 mb-4">
+                            <span class="px-2 py-1 bg-gray-200 dark:bg-gray-700 rounded text-xs">React</span>
+                            <span class="px-2 py-1 bg-gray-200 dark:bg-gray-700 rounded text-xs">Node.js</span>
+                            <span class="px-2 py-1 bg-gray-200 dark:bg-gray-700 rounded text-xs">MongoDB</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="text-primary hover:underline text-sm font-medium">Live Demo <i class="fas fa-external-link-alt text-xs"></i></a>
+                            <a href="#" class="text-gray-600 dark:text-gray-400 hover:text-primary text-sm font-medium"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-gradient-to-br from-green-500 to-teal-500 flex items-center justify-center">
+                        <i class="fas fa-tasks text-6xl text-white/50"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Task Manager App</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">Collaborative task management tool with real-time updates, drag-and-drop boards, and team features.</p>
+                        <div class="flex gap-2 mb-4">
+                            <span class="px-2 py-1 bg-gray-200 dark:bg-gray-700 rounded text-xs">Vue.js</span>
+                            <span class="px-2 py-1 bg-gray-200 dark:bg-gray-700 rounded text-xs">Firebase</span>
+                            <span class="px-2 py-1 bg-gray-200 dark:bg-gray-700 rounded text-xs">Tailwind</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="text-primary hover:underline text-sm font-medium">Live Demo <i class="fas fa-external-link-alt text-xs"></i></a>
+                            <a href="#" class="text-gray-600 dark:text-gray-400 hover:text-primary text-sm font-medium"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-gradient-to-br from-orange-500 to-red-500 flex items-center justify-center">
+                        <i class="fas fa-utensils text-6xl text-white/50"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Food Delivery App</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">Restaurant ordering system with delivery tracking, reviews, and loyalty rewards program.</p>
+                        <div class="flex gap-2 mb-4">
+                            <span class="px-2 py-1 bg-gray-200 dark:bg-gray-700 rounded text-xs">React Native</span>
+                            <span class="px-2 py-1 bg-gray-200 dark:bg-gray-700 rounded text-xs">Express</span>
+                            <span class="px-2 py-1 bg-gray-200 dark:bg-gray-700 rounded text-xs">PostgreSQL</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="text-primary hover:underline text-sm font-medium">Live Demo <i class="fas fa-external-link-alt text-xs"></i></a>
+                            <a href="#" class="text-gray-600 dark:text-gray-400 hover:text-primary text-sm font-medium"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <script src="main.js"></script>
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 bg-white dark:bg-gray-800">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4">Get In Touch</h2>
+            <p class="text-gray-600 dark:text-gray-400 text-center mb-12">
+                Have a project in mind or just want to say hello? Fill out the form below and I'll get back to you as soon as possible.
+            </p>
+            <form id="contact-form" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="name" class="block mb-2 font-medium">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe" class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-colors">
+                    </div>
+                    <div>
+                        <label for="email" class="block mb-2 font-medium">Your Email</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com" class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-colors">
+                    </div>
+                </div>
+                <div>
+                    <label for="subject" class="block mb-2 font-medium">Subject</label>
+                    <input type="text" id="subject" name="subject" required placeholder="Project Inquiry" class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-colors">
+                </div>
+                <div>
+                    <label for="message" class="block mb-2 font-medium">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Your message here..." class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent focus:ring-2 focus:ring-primary focus:border-transparent outline-none resize-none transition-colors"></textarea>
+                </div>
+                <button type="submit" class="w-full px-8 py-4 bg-primary text-white rounded-lg font-semibold hover:bg-secondary transition-colors">
+                    Send Message <i class="fas fa-paper-plane ml-2"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-4 border-t border-gray-200 dark:border-gray-800">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-gray-600 dark:text-gray-400 text-sm">© 2024 John Doe. All rights reserved.</p>
+            <div class="flex gap-4">
+                <a href="#" class="text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"><i class="fab fa-github text-xl"></i></a>
+                <a href="#" class="text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                <a href="#" class="text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"><i class="fab fa-twitter text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>
